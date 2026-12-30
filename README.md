@@ -14,10 +14,9 @@
 📖 Security and formal methods
 
 # Current Projects
-⚙️ Implementing an arena allocator
-⚙️ Implementing a temporal logic based model checker
-⚙️ Implementing an HTTP server and MQTT broker from scratch
-⚙️ Implementing a compiler for my programming language in C/C++
+⚙️ Implementing a temporal logic based model checker \
+⚙️ Implementing a compiler for my programming language in C++ \
+⚙️ Implementing a kernel from scratch in C++
 
 # Stats
 ![GitHub Developer Score](https://github-stats-eta-two.vercel.app/api/stats/WanakitsamphanTh)
